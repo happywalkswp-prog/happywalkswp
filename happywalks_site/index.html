@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy Walks with Pelin</title>
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#0b2545; --navy-2:#0f315f; --cream:#fffdf8; --accent:#ffcb77; --ink:#0b1b2b; }
+  *{box-sizing:border-box} html,body{height:100%}
+  body{ margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--ink); background:var(--cream); }
+  .nav{ position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(10px); background:rgba(11,37,69,.85); color:#fff; border-bottom:1px solid rgba(255,255,255,.08); }
+  .nav-inner{max-width:1120px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between;}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:#fff;}
+  .brand img{width:40px; height:40px; border-radius:8px; object-fit:cover}
+  .brand span{font-weight:800; letter-spacing:.2px}
+  .links{display:flex; gap:22px; align-items:center}
+  .links a{color:#fff; text-decoration:none; font-weight:600; opacity:.9}
+  .btn{display:inline-block; padding:12px 18px; border-radius:10px; font-weight:700; text-decoration:none; background:var(--accent); color:#2b1a00;}
+  .btn-nav{background:#ffcb77; color:#2b1a00}
+  .mobile-toggle{display:none; color:#fff; font-size:24px; cursor:pointer}
+  .hero{ min-height:88vh; display:grid; place-items:center; text-align:center; color:#fff; background: radial-gradient(1200px 600px at 80% -10%, rgba(255,203,119,.15), transparent 60%), linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%); padding:90px 20px 60px; }
+  .hero-inner{max-width:960px}
+  .hero img.logo{width:88px; height:88px; border-radius:16px; margin-bottom:14px}
+  .hero h1{margin:10px 0 14px; font-size:clamp(36px,6vw,64px); line-height:1.05; letter-spacing:-.5px}
+  .hero p{margin:0 auto 28px; max-width:720px; font-size:clamp(16px,2.3vw,20px); opacity:.92}
+  .hero .cta-wrap{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
+  .btn-hero{background:#ffcb77; color:#2b1a00; padding:14px 22px; border-radius:12px}
+  .btn-outline{background:transparent; color:#fff; border:1.5px solid rgba(255,255,255,.35)}
+  section{padding:80px 20px} .container{max-width:1120px; margin:0 auto} .section-title{font-size:32px; margin:0 0 14px} .muted{color:#5b6a7a}
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  .card{ background:#fff; border:1px solid rgba(11,27,43,.08); border-radius:16px; padding:22px; box-shadow:0 8px 30px rgba(11,27,43,.06); }
+  .card h3{margin:0 0 8px; font-size:20px} .pill{display:inline-block; background:#eef4ff; color:#0f315f; padding:6px 10px; border-radius:999px; font-size:13px; font-weight:700}
+  .gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:16px}
+  .gallery img{ width:100%; height:360px; object-fit:cover; border-radius:18px; box-shadow:0 14px 40px rgba(11,27,43,.12); }
+  .embed{ background:#fff; border:1px solid rgba(11,27,43,.08); border-radius:16px; padding:10px; box-shadow:0 8px 30px rgba(11,27,43,.06); }
+  iframe{width:100%; height:720px; border:0; border-radius:12px}
+  .contact{ display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center }
+  .contact-card{ background:#fff; border:1px solid rgba(11,27,43,.08); border-radius:16px; padding:24px; box-shadow:0 8px 30px rgba(11,27,43,.06); }
+  .contact-card a{color:#0f315f; font-weight:700; text-decoration:none}
+  footer{padding:60px 20px; background:#0b2545; color:#dbe7ff; text-align:center} footer a{color:#ffcb77; text-decoration:none; font-weight:700}
+  @media (max-width:960px){ .cards{grid-template-columns:1fr} .gallery{grid-template-columns:1fr} .contact{grid-template-columns:1fr} .links{display:none} .mobile-toggle{display:block} }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top"><img src="logo.png" alt="Happy Walks logo"><span>Happy Walks with Pelin</span></a>
+    <div class="links" id="navlinks">
+      <a href="#services">Services</a><a href="#gallery">Dogs</a><a href="#book">Book</a><a href="#contact">Contact</a>
+      <a class="btn btn-nav" href="https://calendly.com/happywalkswp" target="_blank" rel="noopener">Book a Walk</a>
+    </div>
+    <div class="mobile-toggle" onclick="document.getElementById('navlinks').style.display = document.getElementById('navlinks').style.display==='flex' ? 'none':'flex'">☰</div>
+  </div>
+</nav>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <img class="logo" src="logo.png" alt="Happy Walks with Pelin">
+    <h1>You work — we walk.</h1>
+    <p>Reliable, loving dog walks across Orlando. Early mornings & evenings available. <strong>First walk free.</strong></p>
+    <div class="cta-wrap">
+      <a class="btn btn-hero" href="https://calendly.com/happywalkswp" target="_blank" rel="noopener">Book a Walk</a>
+      <a class="btn btn-outline" href="#services">See Services</a>
+    </div>
+  </div>
+</header>
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Services & Pricing</h2>
+    <p class="muted">Simple, transparent rates. Photo updates included.</p>
+    <div class="cards">
+      <div class="card"><span class="pill">Most Popular</span><h3>Standard Walk (60 min)</h3><p>$30 / dog • Neighborhood walk, potty break & water refill.</p></div>
+      <div class="card"><h3>Puppy Walk & Play</h3><p>$30 / session • Shorter walk + basic reinforcement & cuddles.</p></div>
+      <div class="card"><h3>Group Walks</h3><p>$20 / dog • Friendly pairs or trios in the same area.</p></div>
+    </div>
+  </div>
+</section>
+<section id="gallery">
+  <div class="container">
+    <h2 class="section-title">Happy Clients</h2>
+    <p class="muted">Poodles, Goldens & every waggy friend in between.</p>
+    <div class="gallery">
+      <img alt="Happy Poodle" src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=1400&auto=format&fit=crop">
+      <img alt="Golden Retriever on a walk" src="https://images.unsplash.com/photo-1558788353-f76d92427f16?q=80&w=1400&auto=format&fit=crop">
+    </div>
+    <div style="text-align:center; margin-top:22px"><a class="btn" href="https://instagram.com/happywalkswp" target="_blank" rel="noopener">@happywalkswp</a></div>
+  </div>
+</section>
+<section id="book">
+  <div class="container">
+    <h2 class="section-title">Book Your First Walk (Free)</h2>
+    <p class="muted">Pick a time that works for you. I’ll confirm details by text.</p>
+    <div class="embed"><iframe src="https://calendly.com/happywalkswp" title="Calendly — Happy Walks with Pelin" loading="lazy"></iframe></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="container contact">
+    <div class="contact-card">
+      <h2 class="section-title" style="margin-top:0">Get in Touch</h2>
+      <p>📍 Orlando (Baldwin Park, Lake Eola/Downtown, Winter Park, Lake Nona)</p>
+      <p>📞 <a href="tel:16893088960">689‑308‑8960</a></p>
+      <p>✉️ <a href="mailto:happywalkswp@gmail.com">happywalkswp@gmail.com</a></p>
+      <div style="margin-top:12px"><a class="btn" href="https://calendly.com/happywalkswp" target="_blank" rel="noopener">Book a Walk</a></div>
+    </div>
+    <div class="contact-card"><h3 style="margin-top:0">What to Expect</h3>
+      <ul style="margin:0; padding-left:18px; line-height:1.7">
+        <li>On‑time pickup from your home</li><li>Plenty of sniff time & safe routes</li><li>Photo updates during/after each walk</li><li>Water refill & light paw clean</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<footer>© 2025 Happy Walks with Pelin • <a href="https://instagram.com/happywalkswp" target="_blank" rel="noopener">@happywalkswp</a></footer>
+</body>
+</html>
